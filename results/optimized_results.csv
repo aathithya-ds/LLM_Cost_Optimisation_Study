@@ -1,0 +1,60 @@
+request_id,question,answer,input_tokens,output_tokens,total_tokens,cache_hit
+1,What is Artificial Intelligence?,"Here is the answer to your question:
+
+**Key Concepts**
+* **Artificial Intelligence (AI):** A branch of computer science that makes machines think, learn, and solve problems like humans.
+* **Human-like Tasks:** AI systems can reason, learn from past mistakes, understand language, and recognize patterns.
+* **Data-Driven:** AI requires large amounts of data to learn and improve its performance over time.
+
+**Important Definitions**
+* **Machine Learning (ML):** A type of AI where computers learn automatically from data without being explicitly programmed for every new task.
+* **Algorithm:** A set of step-by-step instructions or rules that a computer follows to solve a problem or complete a task.
+
+**Relevant Example**
+* **Streaming Recommendations:** Services like Netflix or YouTube use AI to track what you watch and suggest new movies or videos you might like based on your past choices.",44,187,231,False
+2,Explain Machine Learning in simple words.,"**Key Concepts**
+* **Definition:** A type of computer science where computers learn from data instead of being explicitly programmed by humans.
+* **Pattern Recognition:** Finding trends, rules, or connections in large amounts of data.
+* **Improvement:** The system gets better at its task over time as it sees more data and makes corrections.
+
+**Important Definitions**
+* **Machine Learning (ML):** Teaching computers to learn and make decisions on their own using experience (data).
+* **Training Data:** The information given to the computer to help it learn.
+* **Model:** The final program created after the computer learns from the data.
+
+**Relevant Example**
+* **Email Spam Filters:** 
+  * You feed a computer thousands of examples of ""spam"" and ""not spam"" emails (Training Data).
+  * The computer learns what words and features make an email spam (Pattern Recognition).
+  * The computer uses this learning to automatically send new junk emails to your spam folder (Model in action).",46,211,257,False
+3,What is Generative AI?,"Here is the answer to what Generative AI is:
+
+**Key Concept**
+* Generative AI is a type of Artificial Intelligence that can create new content—such as text, images, music, and code—based on the data it has learned from.
+
+**Important Definition**
+* **Machine Learning Model:** A computer program trained on a large amount of data to recognize patterns and make predictions or generate new content. 
+
+**Example**
+* A user types a text prompt like, ""Draw a cat wearing a red hat,"" and the Generative AI tool (like DALL-E) creates a brand-new, unique image matching that description.",45,135,180,False
+4,What is an LLM?,"Here is the answer about a Large Language Model (LLM):
+
+*   **Key Definition:** An LLM is a type of artificial intelligence (AI) designed to understand, generate, and translate human language.
+*   **Key Concept:** It is called ""large"" because it is trained on massive amounts of text data using deep learning and billions of parameters (settings that help the AI learn patterns).
+*   **Key Concept:** It works by predicting the most likely next word in a sentence based on the context of the words that came before it.
+*   **Relevant Example:** OpenAI's ChatGPT or Google's Gemini are popular LLMs that you can chat with to write essays, answer questions, or translate languages.",45,149,194,False
+5,Explain Python in simple words.,"Here is a simple explanation of Python:
+
+**Key Concepts**
+* **High-Level Language:** It reads very much like normal English, making it easy for humans to understand and write.
+* **Interpreted Language:** The computer translates and runs the code line-by-line, which makes finding and fixing mistakes easier.
+* **General-Purpose:** It can be used for many different tasks, from simple scripts to complex web applications.
+* **Large Ecosystem:** It comes with a massive collection of pre-written code (libraries) that save time.
+
+**Important Definitions**
+* **Python:** A popular, beginner-friendly computer programming language created by Guido van Rossum in 1991.
+* **Code:** A set of instructions written in a programming language that tells a computer what to do.
+* **Library:** A collection of pre-made code that lets programmers add complex features without writing them from scratch.
+
+**Relevant Example**
+* **Automating a boring task:** Instead of manually renaming 1,000 photo files one by one, a Python program can be written in about five lines of code to do it automatically in less than a second.",45,246,291,False

@@ -1,0 +1,6 @@
+question,baseline_words,optimized_words,baseline_keyword_coverage,optimized_keyword_coverage,baseline_matched_keywords,optimized_matched_keywords,baseline_input_tokens,baseline_output_tokens,optimized_input_tokens,optimized_output_tokens,manual_correctness_score_optimized,manual_relevance_score_optimized,manual_completeness_score_optimized
+What is Artificial Intelligence?,548,136,100.0,100.0,"machine, intelligence, learning, problem","machine, intelligence, learning, problem",6,760,44,187,,,
+Explain Machine Learning in simple words.,328,153,100.0,75.0,"data, learn, pattern, prediction","data, learn, pattern",8,462,46,211,,,
+What is Generative AI?,481,95,100.0,100.0,"generate, content, text, image","generate, content, text, image",7,739,45,135,,,
+What is an LLM?,349,111,100.0,100.0,"large, language, model, text","large, language, model, text",7,501,45,149,,,
+Explain Python in simple words.,185,170,75.0,100.0,"language, code, computer","programming, language, code, computer",7,266,45,246,,,

@@ -1,0 +1,154 @@
+request_id,question,answer,input_tokens,output_tokens,total_tokens
+1,What is Artificial Intelligence?,"At its core, **Artificial Intelligence (AI)** refers to the simulation of human intelligence in machines that are programmed to think, learn, reason, and solve problems. 
+
+Rather than just following strict, pre-written rules (like a traditional computer program), AI systems can analyze data, recognize patterns, and make decisions or predictions autonomously.
+
+Here is a breakdown to help understand AI better:
+
+---
+
+### 1. How Does AI Work?
+Traditional software requires a human to explicitly code every possible scenario (e.g., *""If the user clicks X, do Y""*). AI—specifically **Machine Learning**—works differently. It relies on **data and algorithms**. 
+* Instead of telling the computer *how* to solve a problem, you feed the computer massive amounts of data and let it figure out the rules on its own.
+* **Example:** To teach an AI to recognize cats, you don't write rules about whiskers and pointy ears. Instead, you show it thousands of photos of cats. The AI analyzes the photos and builds an internal mathematical model to identify cats on its own.
+
+---
+
+### 2. Common Types of AI
+AI is generally categorized in two ways: by its **capabilities** and by its **functionality**.
+
+#### By Capability:
+* **Narrow AI (Weak AI):** This is the only type of AI that currently exists. It is designed to perform a *specific* task (e.g., facial recognition, driving a car, or playing chess). Siri, ChatGPT, and recommendation algorithms on Netflix are all examples of Narrow AI.
+* **Artificial General Intelligence (AGI):** This is theoretical AI that would have the cognitive abilities of a human across *any* domain. An AGI could learn to write poetry, drive a car, do medical surgery, and tell jokes just as well as a human. (This does not exist yet).
+* **Artificial Superintelligence (ASI):** A hypothetical future stage where AI surpasses human intelligence across all fields.
+
+---
+
+### 3. Key Subfields of AI
+AI is a broad umbrella term that encompasses several specific technologies:
+* **Machine Learning (ML):** Teaching computers to learn from data without being explicitly programmed.
+* **Deep Learning:** A subset of machine learning inspired by the human brain, using multi-layered ""neural networks"" to process complex data like images, audio, and large amounts of text.
+* **Natural Language Processing (NLP):** The ability of computers to understand, interpret, and generate human language (e.g., translation tools and chatbots like ChatGPT).
+* **Computer Vision:** Enabling computers to ""see"" and interpret visual information from the world (e.g., facial recognition and self-driving car cameras).
+
+---
+
+### 4. Real-World Examples of AI in Daily Life
+You likely use AI dozens of times a day without realizing it:
+* **Recommendation Engines:** Netflix, Spotify, and TikTok suggesting movies, songs, or videos based on your past behavior.
+* **Navigation:** Google Maps or Waze calculating the fastest route and predicting traffic in real time.
+* **Virtual Assistants:** Siri, Alexa, and Google Assistant.
+* **Finance:** Fraud detection systems that flag unusual credit card transactions instantly.
+* **Generative AI:** Tools like ChatGPT (for text) and Midjourney (for images) that can create completely new content based on a simple text prompt.
+
+---
+
+### Summary
+Artificial Intelligence is a rapidly evolving technology aimed at creating machines capable of mimicking human cognitive functions. While it holds massive potential to revolutionize medicine, science, and productivity, it also brings important ethical challenges regarding privacy, job displacement, and safety.",6,760,766
+2,Explain Machine Learning in simple words.,"Imagine teaching a toddler how to recognize a cat. 
+
+You don’t give the child a strict rulebook (e.g., *""A cat has two pointy ears, whiskers, and weighs between 8 and 10 pounds""*). Instead, you show the child lots of pictures. When they point to a dog and say ""cat,"" you gently say, ""No, that's a dog."" When they point to a cat, you say, ""Yes, good job!"" 
+
+After seeing hundreds of pictures, the child figures out the pattern on their own and can spot a cat even if they’ve never seen that specific cat before.
+
+**Machine Learning (ML) is teaching computers the exact same way.** 
+
+Instead of writing thousands of strict rules for a computer to follow, programmers give the computer a massive amount of data and let the computer figure out the rules by itself.
+
+### Here are the 3 simple steps of Machine Learning:
+
+1. **Data (Experience):** You feed the computer a lot of information. For example, thousands of emails, labeled either ""Spam"" or ""Not Spam.""
+2. **Training (Learning):** The computer looks for patterns in that data. (e.g., *Emails with the word ""FREE"" in all-caps are usually spam.*)
+3. **Prediction (Action):** You give the computer a brand-new email. Because of its training, it guesses whether it’s spam or not. If it gets it wrong, it adjusts its internal settings so it does better next time.
+
+### Real-world examples you use every day:
+* **Netflix/YouTube:** They look at what you’ve watched in the past and say, *""People who like those shows also like this one.""*
+* **Spotify:** It learns your music taste and creates a personalized weekly playlist for you.
+* **Google Maps:** It looks at current traffic data from thousands of phones and figures out the fastest route before you even hit the road.
+
+**In short:** Traditional programming is telling a computer *how* to solve a problem step-by-step. Machine Learning is giving a computer the tools to *learn* how to solve the problem on its own.",8,462,470
+3,What is Generative AI?,"**Generative AI** (short for generative artificial intelligence) is a type of artificial intelligence technology that can create new content—such as text, images, music, audio, and video—in response to prompts or instructions from a user. 
+
+Unlike traditional AI, which is designed to analyze data, recognize patterns, or make predictions (like recommending a movie or filtering spam), generative AI is designed to **create**.
+
+Here is a breakdown of how it works, what it can do, and why it matters:
+
+---
+
+### How Does It Work?
+Generative AI is powered by **Machine Learning**—specifically, deep learning models trained on massive amounts of data. 
+1. **Training:** The AI is fed billions of examples of existing human work (e.g., books, articles, paintings, photographs, or audio recordings). 
+2. **Pattern Recognition:** It learns the underlying rules, structures, and relationships within that data.
+3. **Generation:** When a user gives it a prompt (like, *""Write a poem about a robot in space""*), the AI uses probability to generate a brand-new response word-by-word or pixel-by-pixel, based on what it learned during training.
+
+---
+
+### Common Types of Generative AI
+Generative AI tools are usually categorized by the type of output they produce:
+
+* **Text-to-Text (Large Language Models):** These models understand and generate human-like text. They can write essays, summarize documents, translate languages, and code.
+  * *Examples:* OpenAI’s ChatGPT, Google Gemini, Anthropic’s Claude.
+* **Text-to-Image:** These models create detailed artwork, realistic photos, or graphics from a simple text description.
+  * *Examples:* Midjourney, OpenAI’s DALL-E 3, Stability AI’s Stable Diffusion.
+* **Text-to-Video:** These tools generate short, realistic, or stylized video clips from text prompts.
+  * *Examples:* OpenAI’s Sora, Runway, Pika.
+* **Text-to-Audio / Voice:** These can clone voices, generate realistic sound effects, or compose original music in various genres.
+  * *Examples:* Suno, Udio, ElevenLabs.
+
+---
+
+### Why is Generative AI a Big Deal?
+* **Accessibility:** You don’t need to know how to code or paint to use it. You can simply talk to it in plain English (or any other human language).
+* **Productivity Boost:** It automates routine tasks like drafting emails, summarizing meeting notes, and debugging software code.
+* **Creativity Amplification:** It acts as a ""co-pilot"" for artists, writers, and designers, helping them brainstorm ideas and overcome creative blocks much faster.
+
+---
+
+### Limitations and Challenges
+Despite its power, generative AI has significant limitations:
+* **Hallucinations:** AI models sometimes invent false information and present it as absolute fact.
+* **Bias:** Because they are trained on human data, they can replicate and amplify human prejudices and stereotypes.
+* **Copyright and Ethics:** Many models were trained on copyrighted material without the original creators' permission or compensation, leading to ongoing legal battles.
+* **Misuse:** It can be used to create convincing fake news, scams, and ""deepfake"" images or videos. 
+
+In summary, Generative AI represents a massive shift in how humans interact with computers—transforming technology from a tool that *processes* information into a partner that *creates* it.",7,739,746
+4,What is an LLM?,"**LLM** stands for **Large Language Model**. 
+
+At its core, an LLM is a type of artificial intelligence (AI) computer program designed to understand, generate, and interact in human language. They are the technology powering modern AI chatbots like ChatGPT, Google Gemini, and Anthropic's Claude.
+
+Here is a breakdown of what the terms mean:
+
+*   **Large:** They are trained on massive amounts of data—often a significant portion of the publicly available internet, including books, articles, websites, and code. They also have billions of ""parameters"" (the internal variables the model uses to process information), which allow them to capture complex patterns in language.
+*   **Language:** They are designed specifically to process human text (natural language), rather than numbers or images (though newer ""multimodal"" LLMs can handle images and audio, too).
+*   **Model:** They are mathematical models that use machine learning (specifically deep learning) to predict what comes next.
+
+### How do they work?
+Despite sounding like they ""think,"" LLMs don't actually understand the world the way humans do. Instead, they are extremely sophisticated **prediction machines**. 
+
+When you type a prompt, the LLM looks at the sequence of words and calculates the most statistically likely next word (or part of a word), then the next, and so on, until the response is complete. Think of it like the predictive text on your smartphone, but on a superhuman scale.
+
+### What can LLMs do?
+Because they have ingested so much text, LLMs have absorbed a vast amount of general knowledge. They can be used for a wide variety of tasks, including:
+*   **Answering questions** and explaining complex topics.
+*   **Writing** essays, emails, poems, and stories.
+*   **Translating** between different languages.
+*   **Writing and debugging computer code.**
+*   **Summarizing** long documents.
+
+### Limitations
+While powerful, LLMs have notable weaknesses:
+*   **""Hallucinations"":** They can invent false information and present it as absolute fact.
+*   **Lack of true reasoning:** They mimic human intelligence based on patterns, but they don't actually ""know"" what they are saying.
+*   **Bias:** Because they are trained on human-generated data from the internet, they can inherit and repeat human biases and stereotypes.",7,501,508
+5,Explain Python in simple words.,"Imagine you want to give instructions to a computer, but computers only understand complicated 1s and 0s. 
+
+**Python** is a ""translator language"" that lets you talk to the computer using normal English words. 
+
+Here is what makes Python so special:
+
+* **It’s super easy to read:** Unlike other computer languages that look like a mess of secret codes, Python looks almost like plain English. For example, to tell Python to show the words ""Hello, World!"" on the screen, you literally just type:
+  `print(""Hello, World!"")`
+* **It’s like digital Lego:** Python comes with thousands of pre-made blocks of code (called ""libraries"") created by other people. Want to build a game? There’s a block for that. Want to make an AI that recognizes faces? There’s a block for that. You just snap them together instead of building everything from scratch.
+* **It’s a jack-of-all-trades:** People use Python to build websites, create video games, analyze huge amounts of data, fly drones, and run Artificial Intelligence (like ChatGPT!).
+
+**In short:** Python is a popular, beginner-friendly computer language that lets you turn your ideas into working software quickly and easily.",7,266,273
